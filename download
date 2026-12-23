@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+env/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Models and accelerator build artifacts
+*.pt
+*.engine
+*.onnx
+*.openvino/
+
+# Input media and generated outputs
+videos/*
+!videos/.gitkeep
+logs/
+replays/
+screenshots/
+outputs/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Generated images, presentations, and caches
+*.png
+*.jpg
+*.jpeg
+*.pptx
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Runtime output folders
+incidents/
+screenshots_output/
+debug_dump/
